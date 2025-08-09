@@ -1,0 +1,236 @@
+{
+  "project_info": {
+    "client_location": "Marseille",
+    "room_size": "4.0m\u00b2",
+    "budget_type": "budget"
+  },
+  "quote_summary": {
+    "total_price_excl_vat": 4952.4,
+    "total_vat": 495.24,
+    "total_price_incl_vat": 5447.64,
+    "estimated_duration_days": 10.0,
+    "global_confidence_score": 0.86
+  },
+  "zones": [
+    {
+      "zone_name": "Bathroom",
+      "tasks": [
+        {
+          "task_name": "Tile Removal",
+          "materials": [],
+          "labor": {
+            "hours": 4.5,
+            "rate_per_hour": 35.0,
+            "total_labor_cost": 157.5,
+            "margin_percentage": 0.15,
+            "vat_rate": 0.1,
+            "confidence_modifier": 0.9
+          },
+          "estimated_duration_hours": 4.5,
+          "vat_rate": 0.1,
+          "subtotal_excl_vat": 181.12,
+          "vat_amount": 18.11,
+          "subtotal_incl_vat": 199.24,
+          "margin_percentage": 0.15,
+          "confidence_score": 0.9
+        },
+        {
+          "task_name": "Plumbing for Shower",
+          "materials": [
+            {
+              "name": "Budget shower",
+              "quantity": 1,
+              "unit": "set",
+              "unit_price": 120.0,
+              "total_price": 120.0
+            },
+            {
+              "name": "Budget pipes and fittings",
+              "quantity": 1,
+              "unit": "set",
+              "unit_price": 80.0,
+              "total_price": 80.0
+            }
+          ],
+          "labor": {
+            "hours": 26.5,
+            "rate_per_hour": 45.0,
+            "total_labor_cost": 1192.5,
+            "margin_percentage": 0.2,
+            "vat_rate": 0.1,
+            "confidence_modifier": 0.8
+          },
+          "estimated_duration_hours": 26.5,
+          "vat_rate": 0.1,
+          "subtotal_excl_vat": 1671.0,
+          "vat_amount": 167.1,
+          "subtotal_incl_vat": 1838.1,
+          "margin_percentage": 0.2,
+          "confidence_score": 0.8
+        },
+        {
+          "task_name": "Toilet Replacement",
+          "materials": [
+            {
+              "name": "Budget toilet",
+              "quantity": 1,
+              "unit": "piece",
+              "unit_price": 150.0,
+              "total_price": 150.0
+            }
+          ],
+          "labor": {
+            "hours": 9.0,
+            "rate_per_hour": 40.0,
+            "total_labor_cost": 360.0,
+            "margin_percentage": 0.15,
+            "vat_rate": 0.1,
+            "confidence_modifier": 0.95
+          },
+          "estimated_duration_hours": 9.0,
+          "vat_rate": 0.1,
+          "subtotal_excl_vat": 586.5,
+          "vat_amount": 58.65,
+          "subtotal_incl_vat": 645.15,
+          "margin_percentage": 0.15,
+          "confidence_score": 0.95
+        },
+        {
+          "task_name": "Vanity Installation",
+          "materials": [
+            {
+              "name": "Budget vanity",
+              "quantity": 1,
+              "unit": "piece",
+              "unit_price": 200.0,
+              "total_price": 200.0
+            }
+          ],
+          "labor": {
+            "hours": 13.0,
+            "rate_per_hour": 40.0,
+            "total_labor_cost": 520.0,
+            "margin_percentage": 0.15,
+            "vat_rate": 0.1,
+            "confidence_modifier": 0.9
+          },
+          "estimated_duration_hours": 13.0,
+          "vat_rate": 0.1,
+          "subtotal_excl_vat": 828.0,
+          "vat_amount": 82.8,
+          "subtotal_incl_vat": 910.8,
+          "margin_percentage": 0.15,
+          "confidence_score": 0.9
+        },
+        {
+          "task_name": "Wall Painting",
+          "materials": [
+            {
+              "name": "Budget paint",
+              "quantity": 2,
+              "unit": "liter",
+              "unit_price": 15.0,
+              "total_price": 30.0
+            },
+            {
+              "name": "Budget sealant",
+              "quantity": 1,
+              "unit": "tube",
+              "unit_price": 10.0,
+              "total_price": 10.0
+            }
+          ],
+          "labor": {
+            "hours": 5.5,
+            "rate_per_hour": 35.0,
+            "total_labor_cost": 192.5,
+            "margin_percentage": 0.15,
+            "vat_rate": 0.1,
+            "confidence_modifier": 0.85
+          },
+          "estimated_duration_hours": 5.5,
+          "vat_rate": 0.1,
+          "subtotal_excl_vat": 267.38,
+          "vat_amount": 26.74,
+          "subtotal_incl_vat": 294.11,
+          "margin_percentage": 0.15,
+          "confidence_score": 0.85
+        },
+        {
+          "task_name": "Ceramic Floor Tiling",
+          "materials": [
+            {
+              "name": "Budget ceramic floor",
+              "quantity": 4.0,
+              "unit": "sqm",
+              "unit_price": 25.0,
+              "total_price": 100.0
+            },
+            {
+              "name": "Budget grout and adhesive",
+              "quantity": 1,
+              "unit": "set",
+              "unit_price": 45.0,
+              "total_price": 45.0
+            }
+          ],
+          "labor": {
+            "hours": 9.0,
+            "rate_per_hour": 40.0,
+            "total_labor_cost": 360.0,
+            "margin_percentage": 0.2,
+            "vat_rate": 0.1,
+            "confidence_modifier": 0.85
+          },
+          "estimated_duration_hours": 9.0,
+          "vat_rate": 0.1,
+          "subtotal_excl_vat": 606.0,
+          "vat_amount": 60.6,
+          "subtotal_incl_vat": 666.6,
+          "margin_percentage": 0.2,
+          "confidence_score": 0.85
+        },
+        {
+          "task_name": "Wall Tiling",
+          "materials": [
+            {
+              "name": "Budget ceramic wall",
+              "quantity": 9.6,
+              "unit": "sqm",
+              "unit_price": 20.0,
+              "total_price": 192.0
+            },
+            {
+              "name": "Budget grout and adhesive",
+              "quantity": 1,
+              "unit": "set",
+              "unit_price": 45.0,
+              "total_price": 45.0
+            }
+          ],
+          "labor": {
+            "hours": 11.0,
+            "rate_per_hour": 40.0,
+            "total_labor_cost": 440.0,
+            "margin_percentage": 0.2,
+            "vat_rate": 0.1,
+            "confidence_modifier": 0.85
+          },
+          "estimated_duration_hours": 11.0,
+          "vat_rate": 0.1,
+          "subtotal_excl_vat": 812.4,
+          "vat_amount": 81.24,
+          "subtotal_incl_vat": 893.64,
+          "margin_percentage": 0.2,
+          "confidence_score": 0.85
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "quote_generated_at": "2025-08-09T16:31:40.189251",
+    "quote_valid_until": "2025-09-08T16:31:40.189251",
+    "quote_version": "1.0",
+    "pricing_engine_version": "1.0.0"
+  }
+}

@@ -1,0 +1,14 @@
+task,zone,base_labor_hours,labor_rate_per_hour,margin_percentage,vat_rate,confidence_modifier
+Tile Removal,Bathroom,1.0,35.00,0.15,0.10,0.90
+Plumbing for Shower,Bathroom,6.0,45.00,0.20,0.10,0.80
+Toilet Replacement,Bathroom,2.0,40.00,0.15,0.10,0.95
+Vanity Installation,Bathroom,3.0,40.00,0.15,0.10,0.90
+Wall Painting,Bathroom,1.25,35.00,0.15,0.10,0.85
+Ceramic Floor Tiling,Bathroom,2.0,40.00,0.20,0.10,0.85
+Wall Tiling,Bathroom,2.5,40.00,0.20,0.10,0.85
+Bathtub Installation,Bathroom,4.0,45.00,0.20,0.10,0.85
+Sink Installation,Bathroom,1.5,40.00,0.15,0.10,0.90
+Mirror Installation,Bathroom,0.5,35.00,0.10,0.10,0.95
+Lighting Installation,Bathroom,1.0,45.00,0.15,0.10,0.85
+Waterproofing,Bathroom,2.0,40.00,0.20,0.10,0.80
+Ventilation Installation,Bathroom,2.5,45.00,0.15,0.10,0.85

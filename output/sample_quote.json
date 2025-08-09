@@ -1,0 +1,176 @@
+{
+  "project_info": {
+    "client_location": "Marseille",
+    "room_size": "4m²",
+    "budget_type": "budget-conscious"
+  },
+  "quote_summary": {
+    "total_price_excl_vat": 2450.00,
+    "total_vat": 245.00,
+    "total_price_incl_vat": 2695.00,
+    "estimated_duration_days": 5,
+    "global_confidence_score": 0.85
+  },
+  "zones": [
+    {
+      "zone_name": "Bathroom",
+      "tasks": [
+        {
+          "task_name": "Tile Removal",
+          "materials": [],
+          "labor": {
+            "hours": 4,
+            "rate_per_hour": 35.00,
+            "total_labor_cost": 140.00
+          },
+          "estimated_duration_hours": 4,
+          "vat_rate": 0.10,
+          "subtotal_excl_vat": 140.00,
+          "vat_amount": 14.00,
+          "subtotal_incl_vat": 154.00,
+          "margin_percentage": 0.15,
+          "confidence_score": 0.90
+        },
+        {
+          "task_name": "Plumbing for Shower",
+          "materials": [
+            {
+              "name": "Shower Fixtures",
+              "quantity": 1,
+              "unit_price": 120.00,
+              "total_price": 120.00
+            },
+            {
+              "name": "Pipes and Fittings",
+              "quantity": 1,
+              "unit_price": 80.00,
+              "total_price": 80.00
+            }
+          ],
+          "labor": {
+            "hours": 6,
+            "rate_per_hour": 45.00,
+            "total_labor_cost": 270.00
+          },
+          "estimated_duration_hours": 6,
+          "vat_rate": 0.10,
+          "subtotal_excl_vat": 470.00,
+          "vat_amount": 47.00,
+          "subtotal_incl_vat": 517.00,
+          "margin_percentage": 0.20,
+          "confidence_score": 0.80
+        },
+        {
+          "task_name": "Toilet Replacement",
+          "materials": [
+            {
+              "name": "Budget Toilet",
+              "quantity": 1,
+              "unit_price": 150.00,
+              "total_price": 150.00
+            }
+          ],
+          "labor": {
+            "hours": 2,
+            "rate_per_hour": 40.00,
+            "total_labor_cost": 80.00
+          },
+          "estimated_duration_hours": 2,
+          "vat_rate": 0.10,
+          "subtotal_excl_vat": 230.00,
+          "vat_amount": 23.00,
+          "subtotal_incl_vat": 253.00,
+          "margin_percentage": 0.15,
+          "confidence_score": 0.95
+        },
+        {
+          "task_name": "Vanity Installation",
+          "materials": [
+            {
+              "name": "Budget Vanity",
+              "quantity": 1,
+              "unit_price": 200.00,
+              "total_price": 200.00
+            }
+          ],
+          "labor": {
+            "hours": 3,
+            "rate_per_hour": 40.00,
+            "total_labor_cost": 120.00
+          },
+          "estimated_duration_hours": 3,
+          "vat_rate": 0.10,
+          "subtotal_excl_vat": 320.00,
+          "vat_amount": 32.00,
+          "subtotal_incl_vat": 352.00,
+          "margin_percentage": 0.15,
+          "confidence_score": 0.90
+        },
+        {
+          "task_name": "Wall Painting",
+          "materials": [
+            {
+              "name": "Paint",
+              "quantity": 2,
+              "unit_price": 30.00,
+              "total_price": 60.00
+            },
+            {
+              "name": "Painting Supplies",
+              "quantity": 1,
+              "unit_price": 20.00,
+              "total_price": 20.00
+            }
+          ],
+          "labor": {
+            "hours": 5,
+            "rate_per_hour": 35.00,
+            "total_labor_cost": 175.00
+          },
+          "estimated_duration_hours": 5,
+          "vat_rate": 0.10,
+          "subtotal_excl_vat": 255.00,
+          "vat_amount": 25.50,
+          "subtotal_incl_vat": 280.50,
+          "margin_percentage": 0.15,
+          "confidence_score": 0.85
+        },
+        {
+          "task_name": "Ceramic Floor Tiling",
+          "materials": [
+            {
+              "name": "Ceramic Tiles",
+              "quantity": 4,
+              "unit_price": 25.00,
+              "total_price": 100.00
+            },
+            {
+              "name": "Grout and Adhesive",
+              "quantity": 1,
+              "unit_price": 45.00,
+              "total_price": 45.00
+            }
+          ],
+          "labor": {
+            "hours": 8,
+            "rate_per_hour": 40.00,
+            "total_labor_cost": 320.00
+          },
+          "estimated_duration_hours": 8,
+          "vat_rate": 0.10,
+          "subtotal_excl_vat": 465.00,
+          "vat_amount": 46.50,
+          "subtotal_incl_vat": 511.50,
+          "margin_percentage": 0.20,
+          "confidence_score": 0.85
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "quote_generated_at": "2025-08-09T16:30:00+05:30",
+    "quote_valid_until": "2025-09-09T16:30:00+05:30",
+    "quote_version": "1.0",
+    "pricing_engine_version": "1.0.0"
+  }
+}

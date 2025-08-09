@@ -1,0 +1,115 @@
+{
+  "bathroom": {
+    "tiles": {
+      "ceramic_floor": {
+        "budget": {"price_per_sqm": 25.00, "unit": "sqm"},
+        "standard": {"price_per_sqm": 40.00, "unit": "sqm"},
+        "premium": {"price_per_sqm": 65.00, "unit": "sqm"}
+      },
+      "ceramic_wall": {
+        "budget": {"price_per_sqm": 20.00, "unit": "sqm"},
+        "standard": {"price_per_sqm": 35.00, "unit": "sqm"},
+        "premium": {"price_per_sqm": 55.00, "unit": "sqm"}
+      },
+      "porcelain": {
+        "budget": {"price_per_sqm": 35.00, "unit": "sqm"},
+        "standard": {"price_per_sqm": 50.00, "unit": "sqm"},
+        "premium": {"price_per_sqm": 80.00, "unit": "sqm"}
+      },
+      "natural_stone": {
+        "budget": {"price_per_sqm": 60.00, "unit": "sqm"},
+        "standard": {"price_per_sqm": 90.00, "unit": "sqm"},
+        "premium": {"price_per_sqm": 150.00, "unit": "sqm"}
+      }
+    },
+    "fixtures": {
+      "toilet": {
+        "budget": {"price": 150.00, "unit": "piece"},
+        "standard": {"price": 250.00, "unit": "piece"},
+        "premium": {"price": 450.00, "unit": "piece"}
+      },
+      "vanity": {
+        "budget": {"price": 200.00, "unit": "piece"},
+        "standard": {"price": 350.00, "unit": "piece"},
+        "premium": {"price": 600.00, "unit": "piece"}
+      },
+      "shower": {
+        "budget": {"price": 120.00, "unit": "set"},
+        "standard": {"price": 250.00, "unit": "set"},
+        "premium": {"price": 500.00, "unit": "set"}
+      },
+      "bathtub": {
+        "budget": {"price": 300.00, "unit": "piece"},
+        "standard": {"price": 500.00, "unit": "piece"},
+        "premium": {"price": 1200.00, "unit": "piece"}
+      },
+      "sink": {
+        "budget": {"price": 80.00, "unit": "piece"},
+        "standard": {"price": 150.00, "unit": "piece"},
+        "premium": {"price": 300.00, "unit": "piece"}
+      }
+    },
+    "plumbing": {
+      "pipes_and_fittings": {
+        "budget": {"price": 80.00, "unit": "set"},
+        "standard": {"price": 120.00, "unit": "set"},
+        "premium": {"price": 200.00, "unit": "set"}
+      },
+      "shower_drain": {
+        "budget": {"price": 30.00, "unit": "piece"},
+        "standard": {"price": 50.00, "unit": "piece"},
+        "premium": {"price": 100.00, "unit": "piece"}
+      },
+      "water_heater": {
+        "budget": {"price": 200.00, "unit": "piece"},
+        "standard": {"price": 350.00, "unit": "piece"},
+        "premium": {"price": 600.00, "unit": "piece"}
+      }
+    },
+    "finishes": {
+      "paint": {
+        "budget": {"price_per_liter": 15.00, "unit": "liter"},
+        "standard": {"price_per_liter": 25.00, "unit": "liter"},
+        "premium": {"price_per_liter": 40.00, "unit": "liter"}
+      },
+      "grout_and_adhesive": {
+        "budget": {"price": 45.00, "unit": "set"},
+        "standard": {"price": 65.00, "unit": "set"},
+        "premium": {"price": 90.00, "unit": "set"}
+      },
+      "sealant": {
+        "budget": {"price": 10.00, "unit": "tube"},
+        "standard": {"price": 15.00, "unit": "tube"},
+        "premium": {"price": 25.00, "unit": "tube"}
+      }
+    },
+    "accessories": {
+      "towel_rail": {
+        "budget": {"price": 25.00, "unit": "piece"},
+        "standard": {"price": 45.00, "unit": "piece"},
+        "premium": {"price": 80.00, "unit": "piece"}
+      },
+      "toilet_paper_holder": {
+        "budget": {"price": 15.00, "unit": "piece"},
+        "standard": {"price": 25.00, "unit": "piece"},
+        "premium": {"price": 45.00, "unit": "piece"}
+      },
+      "mirror": {
+        "budget": {"price": 40.00, "unit": "piece"},
+        "standard": {"price": 80.00, "unit": "piece"},
+        "premium": {"price": 150.00, "unit": "piece"}
+      }
+    }
+  },
+  "location_multipliers": {
+    "Marseille": 1.0,
+    "Paris": 1.3,
+    "Lyon": 1.15,
+    "Nice": 1.2,
+    "Bordeaux": 1.1,
+    "Toulouse": 1.05,
+    "Strasbourg": 1.1,
+    "Lille": 1.05,
+    "Nantes": 1.05
+  }
+}
